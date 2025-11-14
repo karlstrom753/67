@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Innebandy Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <!-- SHOP -->
+    <div id="shop">
+        <h3>Shop</h3>
+        <p>Coins: <span id="coins">0</span></p>
+        <button id="buyStick">Köp bättre klubba (50 coins)</button>
+        <p id="message"></p>
+    </div>
+
+<script src="game.js"></script>
+</body>
+</html>
